@@ -173,7 +173,8 @@ This list will help you to decide and choose which skill and tech stack that you
 
 
 ## Tools for Freelance Developer
-TBD
+
+1. **[ScopeForge](https://scopeforge.app/)** - Free, open-source, zero-signup Scope of Work, quote, contract, NDA, and invoice builder with 150 pre-priced freelance templates and 24 browser-based financial calculators across 152 currencies.
 
 ## Gadgets for Freelance Developer
 TBD
